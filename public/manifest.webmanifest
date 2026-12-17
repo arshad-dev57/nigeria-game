@@ -1,0 +1,11 @@
+{
+  "name": "Sunstone Sprint",
+  "short_name": "Sunstone",
+  "description": "3D jungle temple endless runner built for Android portrait play.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1612",
+  "theme_color": "#0d1612",
+  "categories": ["games", "action"]
+}

@@ -1,0 +1,15 @@
+{
+  "appId": "com.sunstonesprint.game",
+  "appName": "Sunstone Sprint",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0d1612",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

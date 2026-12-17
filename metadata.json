@@ -1,0 +1,6 @@
+{
+  "name": "Sunstone Sprint",
+  "description": "An original 3D endless runner set across ancient jungle ruins, canyon bridges, torchlit caverns, and overgrown forest causeways.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
